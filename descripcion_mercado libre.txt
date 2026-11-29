@@ -1,0 +1,101 @@
+Gestión para Kioscos KioscoFlow - La Solución Moderna para tu Negocio
+
+Optimiza la gestión de tu kiosco, despensa o polirubro con KioscoFlow, el software más intuitivo y visual del mercado. Olvídate de las planillas de cálculo complejas y los sistemas antiguos; nuestro sistema está diseñado para ser fácil de usar, rápido y eficiente, adaptándose a cualquier dispositivo.
+
+
+
+CARACTERISTICAS PRINCIPALES:
+
+Interfaz Visual Premium:
+Diseño moderno tipo "Glassmorphism" con modo oscuro, fácil de leer y agradable a la vista, ideal para trabajar durante horas sin cansar la vista.
+
+Lector de Códigos de Barras:
+Compatible con lectores USB (plug and play), Bluetooth, laser de mano, tipo pistola y cualquier lector que funcione como teclado (HID). Escanea productos y agrégalos al carrito instantáneamente sin necesidad de buscarlos manualmente. Asigna códigos de barras a cada producto desde el inventario. Perfecto para agilizar la atención en momentos de alta demanda y atender más clientes en menos tiempo.
+
+Sistema de Caja Rápida (POS):
+Vende seleccionando productos visualmente con iconos o usando el buscador inteligente. Calcula totales y vueltos al instante. Incluye "Venta por Peso" inteligente: creá productos con Tipo de Venta "Por peso (kg)" y se muestran con badge en la grilla; al tocarlos se abre el modal con nombre y precio/kg ya cargados, solo ingresás el peso. También incluye "Venta Rápida" para cobrar artículos sin tenerlos registrados en el inventario, ideal para ventas esporádicas como un café, una empanada, un lomo, un alfajor suelto, una gaseosa del frío, o cualquier producto que no quieras cargar como fijo en tu stock.
+
+Redondeo Inteligente:
+Redondeá el total hacia arriba, hacia abajo o al más cercano en montos de $5, $10, $50 o $100 con un solo clic. Perfecto para evitar la falta de monedas chicas en el comercio.
+
+Bonificaciones y Descuentos:
+Aplicá descuentos a cualquier venta en monto fijo ($) o porcentaje (%), ideal para promociones, ofertas o descuentos a clientes habituales.
+
+Dos Métodos de Pago:
+Pagá una misma venta en dos formas diferentes (por ejemplo, mitad en efectivo y mitad por Mercado Pago). El sistema calcula los recargos de cada método automáticamente.
+
+Recargos por Forma de Pago:
+Configurá porcentajes de recargo por método de pago (efectivo, transferencia, Mercado Pago, tarjeta, fiado). El recargo se suma solo al total según el medio elegido y se muestra antes de confirmar la venta.
+
+Gestión de Inventario:
+Agrega, edita y elimina productos fácilmente. Controla tu stock en tiempo real y recibe alertas visuales cuando queda poca mercadería. Cada producto puede tener su propia foto (se sube desde el celular o PC) que se muestra al vender. Incluye categorías listas para usar: Bebidas, Snacks, Golosinas, Limpieza, Carnes, Fiambres, Verduras y Varios.
+
+Costo, Porcentaje y Precio Automático:
+Cargá el costo de cada producto y el porcentaje de ganancia deseado, y el sistema calcula el precio de venta automáticamente (Precio = Costo + Costo × Porcentaje / 100). También funciona al revés: si cambiás el precio a mano, se recalcula el porcentaje aplicado. Aplica tanto a productos por unidad como por peso/kg. Cada venta guarda el costo de lo vendido al momento de la venta, para que veas la ganancia real de cada operación y la del día.
+
+Gestión de Clientes:
+Registra a tus clientes habituales con nombre y teléfono. Mantén un seguimiento de cada cliente y sus compras. Ideal para ofrecerles promociones personalizadas y mantener una relación comercial sólida.
+
+Compras Fiadas (Cuenta Corriente):
+Permite a tus clientes comprar "a crédito" o "fiado". Registra automáticamente la deuda de cada cliente. Cobra el fiado cuando el cliente pueda pagar (con efectivo, transferencia, Mercado Pago o tarjeta, aplicando el recargo correspondiente). Controla cuánto debe cada cliente en tiempo real y consultá el historial completo de fiados de cada cliente, con opción de enviar el resumen de la deuda por WhatsApp para cobrar más fácil.
+
+Múltiples Métodos de Pago:
+Acepta cobros en Efectivo, Mercado Pago, Tarjeta de Crédito/Débito, Transferencia Bancaria y Cuenta Corriente (Fiado). Cada método se registra y filtra por separado en el historial de ventas y cierre de caja.
+
+Cierre de Caja con Arqueo:
+Genera un resumen detallado con totales por método de pago (Efectivo, M. Pago, Tarjeta, Transferencia, Fiado y Pago de Deudas). Incluye arqueo de caja: compará el efectivo esperado con el efectivo contado y la diferencia se calcula automáticamente. Además muestra la Ganancia del día (ventas menos costos) para que sepas cuánto estás ganando en cada jornada. Abre y cierra caja para llevar un control diario de cada jornada, con opción de reabrir el día si cometiste un error.
+
+Historial de Ventas Detallado:
+Registro completo de todas tus operaciones con fecha, hora, cliente y tipo de pago (efectivo, fiado o pago de deuda). Cada venta muestra también la ganancia generada cuando los productos tienen costo cargado.
+
+Exportación e Importación de Datos:
+Resguarda tu información exportando tus ventas a Excel y JSON. Importa datos fácilmente para restaurar copias de seguridad. Incluye Backup Completo (un solo archivo con productos, ventas, clientes, cierres de caja y configuración de recargos) y Restauración total con confirmación previa.
+
+Impresión de Tickets:
+Genera comprobantes de venta simples y profesionales con un solo clic.
+
+Impresión de Etiquetas de Góndola:
+Imprimí las etiquetas de precio de tus productos directo desde el sistema, listas para pegar en la góndola. Elegís los productos, ajustás la cantidad de copias y las imprimís todas de una sola vez. Funciona con cualquier impresora: térmica de rollo (una etiqueta por página) o comunes en hojas A4 (varias etiquetas por hoja con guía de corte). Incluye 7 medidas predefinidas (50x30, 38x25, 33x20, 29x21, 70x50, 100x50 mm y personalizado con ancho y alto libres en milímetros), vista previa en vivo de cómo va a quedar cada etiqueta, y hoja de calibración para que las etiquetas salgan alineadas perfectás desde la primera impresión. Personalizá cada etiqueta con nombre del negocio, precio grande o gigante, código de barras, categoría y fecha de impresión. Los productos por kilo se imprimen como precio por kg. El botón "Cambios de hoy" selecciona automáticamente los productos cuyo precio modificaste hoy, así reimprimís solo lo que cambió y no gastás papel al pedo. Formato intelligentísimo: valida el código de barras y usa EAN-13 cuando es válido o CODE128 cuando no lo es.
+
+100% Responsivo:
+Úsalo donde quieras. Funciona perfectamente en Computadoras de Escritorio, Notebooks, Tablets y Celulares. La interfaz se adapta automáticamente al tamaño de tu pantalla.
+
+Modo Balanza Automático:
+Activá el botón "Balanza" en el POS y conectá cualquier balanza por USB OTG (HID keyboard). El peso se captura solo en el campo correspondiente. No tecleás nombre, precio ni peso.
+
+Sin Instalaciones Complejas:
+Es una aplicación web estática súper ligera. No requiere servidores pesados ni configuraciones difíciles.
+
+Privacidad Total:
+Los datos se guardan en tu propio dispositivo (LocalStorage), no dependen de una nube externa obligatoria.
+
+
+IDEAL PARA:
+
+- Kioscos
+- Drugstores
+- Despensas
+- Almacenes de barrio
+- Pequeños comercios
+
+
+
+REQUISITOS:
+
+- Cualquier dispositivo con navegador web moderno (Chrome, Edge, Firefox, Safari).
+
+
+
+IMPORTANTE - PERSONALIZACION INCLUIDA:
+
+Una vez realizada la compra, es necesario que nos envíes el NOMBRE DE TU KIOSCO y tu LOGO (si tienes uno). Nosotros nos encargamos de personalizar la aplicación para que quede lista con tu identidad visual antes de entregártela.
+
+
+
+SOPORTE:
+
+- Incluye guía de uso básica y soporte post-venta para puesta en marcha.
+
+
+
+Mejora la atención a tus clientes y el control de tu negocio hoy mismo con KioscoFlow.
